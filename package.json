@@ -1,0 +1,14 @@
+{
+  "name": "laodu-notes",
+  "version": "1.0.0",
+  "description": "老杜 Java 全栈学习笔记导航",
+  "private": true,
+  "scripts": {
+    "sync": "npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^8.6.2",
+    "@capacitor/cli": "^8.6.2",
+    "@capacitor/core": "^8.6.2"
+  }
+}
