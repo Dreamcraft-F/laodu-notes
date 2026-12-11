@@ -1,6 +1,6 @@
 {
   "appId": "com.dreamcraft.laodu",
   "appName": "老杜笔记",
-  "webDir": "www",
+  "webDir": "docs",
   "backgroundColor": "#f6f8fc"
 }
