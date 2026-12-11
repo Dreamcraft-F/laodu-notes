@@ -406,6 +406,16 @@ document.addEventListener('keydown', e => {
 buildChips();
 render();
 
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.card');
+  if (!a) return;
+  const isNative = window.Capacitor && window.Capacitor.isNativePlatform && window.Capacitor.isNativePlatform();
+  if (isNative) {
+    e.preventDefault();
+    window.location.href = a.href;
+  }
+});
+
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', () => {
     navigator.serviceWorker.register('./sw.js').catch(() => {});
